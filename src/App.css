@@ -1,0 +1,15 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #050816;
+  overflow-x: hidden;
+}
+
+/* PREMIUM NOISE EFFECT */
+.noise {
+  background-image:
+    radial-gradient(rgba(255,255,255,0.04) 0.5px, transparent 0.5px);
+  background-size: 3px 3px;
+}
